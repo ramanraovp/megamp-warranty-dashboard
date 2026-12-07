@@ -1,0 +1,26 @@
+Megamp Battery Warranty Claims Dashboard — Project Notes
+========================================================
+
+1. What I Would Add With More Time
+----------------------------------
+- Persistent storage & live backend API: Connect the dashboard to the PostgreSQL
+  + REST API design described in proposal.pdf so claim updates persist across
+  sessions, with localStorage fallback for offline demo mode.
+- New Claim creation & inspection notes modal: Allow staff to file a new claim
+  with serial/date validation and attach technician inspection notes, fault codes,
+  or battery test photos before approving or rejecting.
+- Claim detail drawer & audit timeline: Clicking any row opens its full history
+  (who moved it from New -> Inspection -> Approved/Rejected and when).
+- Automated warranty eligibility check: Verify battery serial manufacture date
+  against the model's warranty period on claim entry to flag out-of-warranty units.
+- Sorting, pagination, and CSV export: Sort columns by date or status, paginate
+  larger claim volumes, and export filtered views for factory weekly reviews.
+- Role-based login & automated tests: Enforce Viewer, Inspector, and Manager
+  permissions in the UI and backend, backed by unit/integration tests for all
+  allowed and disallowed status transitions.
+
+2. AI Tools Used
+----------------
+- Antigravity: Built and tested the project (HTML/CSS/JS dashboard, one-page A4
+  backend proposal PDF, browser verification, and deployment preparation).
+- Claude: Wrote the task prompt and checklist instructions.
